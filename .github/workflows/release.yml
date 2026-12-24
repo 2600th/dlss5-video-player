@@ -197,7 +197,7 @@ jobs:
           subject-path: dist/DLSSVideoPlayer-v*-core-win64.zip
 
       - name: Create draft GitHub Release
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3.1.0
         with:
           tag_name: ${{ env.RELEASE_TAG }}
           # The generated commit list is appended under the body by the action.
